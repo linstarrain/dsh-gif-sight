@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# 个人运行配置与调试产物，不要提交
+text-color/
+config.json
+debug.log
